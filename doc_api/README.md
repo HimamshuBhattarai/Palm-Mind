@@ -191,6 +191,12 @@ REDIS_PORT=6379
 5. Run Server
 uvicorn app.main:app --reload
 
+## 📸 Screenshots
+
+![Database](docs/1.png)
+
+![Vector Database](docs/3.png)
+
 🧪 Testing
 
 Swagger UI: http://localhost:8000/docs
@@ -208,6 +214,7 @@ File versioning
 Streaming LLM responses
 
 Observability with tracing/logging
+
 
 👤 Author
 
