@@ -193,13 +193,13 @@ uvicorn app.main:app --reload
 
 ## 📸 Screenshots
 
-![Database](docs/1.png)
+![Database](app\docs\1.png)
 
-![Vector Database](docs/3.png)
+![Vector Database](app\docs\3.png)
 
 🧪 Testing
 
-Swagger UI: http://localhost:8000/docs
+Swagger UI: http://127.0.0.1:8000/docs
 
 Redis inspection using redis-cli
 
