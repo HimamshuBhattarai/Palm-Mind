@@ -60,7 +60,7 @@ Return Response + Update Memory
 | API Framework | FastAPI |
 | Language | Python 3.10+ |
 | Workflow Orchestration | LangGraph |
-| LLM Provider | OpenAI (via LangChain) |
+| LLM Provider | Xiomi (via Openrouter) |
 | Embeddings | Sentence-Transformers (all-MiniLM-L6-v2) |
 | Vector Database | Pinecone |
 | Chat Memory | Redis |
