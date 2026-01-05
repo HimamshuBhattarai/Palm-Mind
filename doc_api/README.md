@@ -103,10 +103,6 @@ Async	asyncio, async SQLAlchemy
 ├── .env.example
 └── README.md
 
-🔌 API Endpoints
-📄 Document Ingestion
-POST /ingest
-
 
 Form Data
 
