@@ -1,19 +1,17 @@
 from fastapi import FastAPI
-from services.data_process import router
+from router import chunk_file, embedd_file, chat
+from core.database import init_db
 
 app = FastAPI(title="Document Processing API")
 
-# Include the router
-app.include_router(router)
+
+init_db()
+
+app.include_router(chunk_file.router)
+app.include_router(embedd_file.router)
+app.include_router(chat.router)
+
 
 @app.get("/")
 def read_root():
-    return {"message": "Welcome to Document Processing API"}
-
-
-if __name__ == "__main__":
-    import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
-
-
-
+    return {"message": "Internship task for Palm-Mind Technology"}

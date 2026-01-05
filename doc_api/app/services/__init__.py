@@ -1,3 +1,3 @@
-from .data_process import Chunker
+from .chunker import Chunking
 
-__all__ = ["Chunker"]
+__all__ = ["Chunking"]
