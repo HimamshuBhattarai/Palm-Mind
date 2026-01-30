@@ -31,7 +31,7 @@ def intent_node(state):
     except json.JSONDecodeError as e:
         print(f"Error parsing intent JSON: {e}")
         print(f"LLM Response: {res.content}")
-        return {"intent": "qa"}  # Default to QA if parsing fails
+        return {"intent": "qa"} 
 
 
 def rag_node(state):
@@ -57,7 +57,6 @@ def booking_node(state):
     except json.JSONDecodeError as e:
         print(f"Error parsing booking JSON: {e}")
         print(f"LLM Response: {res.content}")
-        # Return empty booking with all null values
         return {
             "booking": {
                 "name": None,

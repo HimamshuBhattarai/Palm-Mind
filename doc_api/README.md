@@ -352,7 +352,6 @@ Redis stores all messages with session context.
 **Himamshu Bhattarai**
 - Computer Science Undergraduate
 - AI / ML / Backend Engineering
-- Internship Task for Palm Mind Technology
 
 ---
 
